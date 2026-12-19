@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Multi-State-Tax-Registration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Multi-State-Tax-Registration?style=flat-square&logo=github&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Multi-State-Tax-Registration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Multi-State-Tax-Registration?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Multi-State-Tax-Registration/forks"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Multi-State-Tax-Registration?style=flat-square&logo=github&color=9cf" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Multi-State-Tax-Registration/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Multi-State-Tax-Registration?style=flat-square&logo=github&color=red" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Multi-State-Tax-Registration/pulls"><img src="https://img.shields.io/github/issues-pr/ishandutta2007/Awesome-Multi-State-Tax-Registration?style=flat-square&logo=github&color=green" alt="GitHub PRs" /></a>
@@ -60,9 +60,9 @@
 
 ## 🔧 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page. Click stars to explore community interest.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page. Click GitHub_Stars to explore community interest.*
 
-| Stars | Project | Description | Language | License |
+| GitHub_Stars | Project | Description | Language | License |
 |-------|---------|-------------|----------|---------|
 | [![NocoDB Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers) | **[NocoDB](https://github.com/nocodb/nocodb)** | Open-source Airtable alternative — relational database & spreadsheet interface used by legal ops teams to track multi-state entity registrations and renewal calendars. | TypeScript | AGPL-3.0 |
 | [![Odoo Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | **[Odoo](https://github.com/odoo/odoo)** | Modular open-source ERP with community localization modules for multi-jurisdiction tax rules, payroll, and statutory reporting across 80+ countries. | Python | LGPL-3.0 |
@@ -79,7 +79,7 @@
 
 ### 🌟 Additional Strong Open-Source Options
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | [![TaxGuard-XAI Stars](https://img.shields.io/github/stars/jc2744-fintech/taxguard-xai?style=social&color=white)](https://github.com/jc2744-fintech/taxguard-xai/stargazers) | **[TaxGuard-XAI](https://github.com/jc2744-fintech/taxguard-xai)** | Interpretable AI framework for compliance risk screening on IRS Form 990 filings (984 ⭐) |
 | [![Due Diligence Agents Stars](https://img.shields.io/github/stars/zoharbabin/due-diligence-agents?style=social&color=white)](https://github.com/zoharbabin/due-diligence-agents/stargazers) | **[Due Diligence Agents](https://github.com/zoharbabin/due-diligence-agents)** | Open-source multi-agent system connecting legal & finance risk flags with citations (149 ⭐) |
@@ -94,7 +94,7 @@
 
 1. **Fork** the repo.
 2. **Add/edit entries** in `README.md` (follow existing table format).
-3. **Include**: name, link, 1–2 sentence description, pricing, free tier, company size (for SaaS), or stars (for OSS).
+3. **Include**: name, link, 1–2 sentence description, pricing, free tier, company size (for SaaS), or GitHub_Stars (for OSS).
 4. **Submit PR** with a short explanation.
 
 > ✨ Star the repo if you find it useful!
